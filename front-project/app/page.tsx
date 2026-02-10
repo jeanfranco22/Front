@@ -1,7 +1,10 @@
-export default function Home() {
+import Home from "./home/page";
+
+export default function App() {
   return (
     <div>
-      <h1>Hola mundo</h1>
+      <Home />
+
     </div>
   );
 }
